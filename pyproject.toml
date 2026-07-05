@@ -1,0 +1,25 @@
+[project]
+name = "poe-rune-checker"
+version = "0.1.0"
+description = "Linux overlay showing live Verisium Rune prices for Path of Exile 2"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+    "mss>=9.0",
+    "pytesseract>=0.3.10",
+    "Pillow>=10.0",
+    "numpy>=1.26",
+    "PyQt6>=6.6",
+    "requests>=2.31",
+]
+
+[project.scripts]
+poe-rune-checker = "poe_rune_checker.main:run"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

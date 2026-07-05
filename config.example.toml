@@ -1,0 +1,34 @@
+# Copy to config.toml and adjust. Reloaded automatically every few seconds.
+
+[capture]
+# Bounded screen region containing the runeshape panel rows, in pixels.
+# Run the (future) setup helper to fill these in for your resolution/UI scale.
+offset_x = 0
+offset_y = 0
+width = 400
+height = 600
+scan_interval_ms = 100
+
+[ocr]
+language = "eng"
+binarization_threshold = 145
+enable_text_color_filtering = true
+text_color_target_r = 50
+text_color_target_g = 42
+text_color_target_b = 34
+text_color_tolerance = 47
+text_color_max_luminance = 145
+tesseract_cmd = "" # leave blank to use tesseract from PATH
+
+[pricing]
+source = "poe2scout" # only backend implemented so far, see pricing.py
+league = "Runes of Aldur"
+display_currency = "exalt"
+refresh_interval_s = 300
+red_threshold = 0.5
+orange_threshold = 1.0
+green_threshold = 5.0
+
+[overlay]
+always_on_top = true
+click_through = true
